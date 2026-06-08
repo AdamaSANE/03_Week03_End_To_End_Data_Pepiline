@@ -1,0 +1,28 @@
+Sales Data Pipeline Summary Report
+==================================
+
+Total Orders: 19
+Total Revenue: $16,612.78
+Average Order Value: $874.36
+
+Sales by Region:
+region
+West     5965.50
+North    4112.96
+South    3300.49
+East     3233.83
+
+Sales by Product Category:
+product_category
+Electronics        9446.95
+Furniture          6649.50
+Office Supplies     516.33
+
+Sales by Month:
+order_month
+2026-01    8278.92
+2026-02    8333.86
+
+Key Findings:
+Top Region: West
+Top Category: Electronics

@@ -1,0 +1,22 @@
+order_id,customer_name,product_category,quantity,unit_price,order_date,region,payment_method
+1001, Alice Johnson ,Electronics,2,499.99,2026-01-05,North,Credit Card
+1002,Bob Smith,Furniture,1,899.50,2026-01-06,South,PayPal
+1003,Carla Gomez,Office Supplies,5,12.99,2026-01-07,East,Credit Card
+1004,David Lee,Electronics,1,1299.00,2026-01-08,West,Bank Transfer
+1005,Eva Brown,Furniture,,450.00,2026-01-09,North,Credit Card
+1006,Frank White,Office Supplies,10,8.50,2026-01-10,South,PayPal
+1007,Grace Kim,Electronics,3,,2026-01-11,East,Credit Card
+1008,Henry Adams,Furniture,2,700.00,2026-01-12,West,Bank Transfer
+1009,Ivy Wilson,Office Supplies,4,15.75,2026-01-13,North,Credit Card
+1010,Jack Miller,Electronics,1,999.99,2026-01-14,South,PayPal
+1010,Jack Miller,Electronics,1,999.99,2026-01-14,South,PayPal
+1011,Karen Davis,Furniture,3,650.00,invalid-date,East,Credit Card
+1012,Liam Scott,Office Supplies,6,11.25,2026-01-16,West,Bank Transfer
+1013,Mia Taylor,Electronics,2,799.99,2026-02-02,North,Credit Card
+1014,Noah Wilson,Furniture,1,1200.00,2026-02-05,South,PayPal
+1015,Olivia Martin,Office Supplies,12,9.99,2026-02-07,East,Credit Card
+1016,Paul Anderson,Electronics,1,1499.00,2026-02-10,West,Bank Transfer
+1017,Quinn Thomas,Furniture,2,500.00,2026-02-12,North,Credit Card
+1018,Rachel Moore,Office Supplies,8,14.50,2026-02-15,South,PayPal
+1019,Sam Clark,Electronics,1,1099.00,2026-02-18,East,Credit Card
+1020,Tina Hall,Furniture,2,850.00,2026-02-21,West,Bank Transfer
